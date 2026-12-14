@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:04,318
+Google Play'de Zihin Park'ı ara, zihnini çalıştır!
+
